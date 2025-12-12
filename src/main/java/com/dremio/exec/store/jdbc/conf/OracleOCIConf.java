@@ -19,12 +19,12 @@ import com.fasterxml.jackson.annotation.JsonIgnore;
 import com.google.common.annotations.VisibleForTesting;
 import io.protostuff.Tag;
 
-@SourceType(value = "OracleOCIARP", label = "OracleOCI",uiConfig = "oracleoci-layout.json")
+@SourceType(value = "OracleOCIARP", label = "CData OracleOCI",uiConfig = "oracleoci-layout.json")
 public class OracleOCIConf extends AbstractArpConf<OracleOCIConf> {
   private static final String ARP_FILENAME = "arp/implementation/oracleoci-arp.yaml";
   private static final ArpDialect ARP_DIALECT =
       AbstractArpConf.loadArpFile(ARP_FILENAME, (ArpDialect::new));
-  private static final String DRIVER = "cdata.jdbc.oracleoci.OracleOCIDriver";
+  private static final String DRIVER = "cdata.jdbc.oracleoci.OracleOciDriver";
 
   @NotBlank
   @Tag(1)
