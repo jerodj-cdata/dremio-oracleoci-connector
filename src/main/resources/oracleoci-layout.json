@@ -10,7 +10,7 @@
         "isGeneral": true,
         "sections": [
           {
-            "name": "OracleOCI Source",
+            "name": "CData OracleOCI Source",
             "layout": "row",
             "elements": [
                 {
